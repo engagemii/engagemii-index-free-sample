@@ -4,7 +4,7 @@
 
 Free data on how visible companies are to AI assistants (ChatGPT, Claude, Perplexity, Gemini and others).
 
-This repo holds a 500-company US sample from the Engagemii Index, the world's largest AI visibility index. The index scores 82 million+ companies on how visible they are to AI assistants. Engagemii logs which AI engines read about each company and how often.
+This repo holds a 500-company US sample from the Engagemii Index, the world's largest AI visibility index. The index scores 81 million+ companies on how visible they are to AI assistants. Engagemii logs which AI engines read about each company and how often.
 
 ## What is in the sample
 
