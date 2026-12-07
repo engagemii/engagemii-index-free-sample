@@ -108,7 +108,7 @@
 106. `longitude`
 107. `siteStatus`
 108. `siteLastChecked`
-109. `phone`
+109. `phone` (in this sample the cell reads "Included at purchase" where a number is held)
 110. `openingHours`
 111. `businessType`
 112. `priceRange`

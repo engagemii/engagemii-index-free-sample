@@ -17,6 +17,8 @@ This repo holds a 500-company US sample from the Engagemii Index, the world's la
 - Tech stack
 - Business relationships on record
 
+The phone column is in the file. Where Engagemii holds a number, the cell reads "Included at purchase". No phone numbers or email addresses are in this sample.
+
 ## Files
 
 | File | What it is |
