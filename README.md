@@ -22,7 +22,7 @@ This repo holds a 500-company US sample from the Engagemii Index, the world's la
 | File | What it is |
 |---|---|
 | `engagemii-index-sample-500.csv` | The 500-company sample, one row per company |
-| `columns.md` | The 116 column names, in file order |
+| `columns.md` | The 117 column names, in file order |
 | `LICENSE` | CC BY 4.0 |
 
 ## How to use
