@@ -24,7 +24,7 @@ The phone column is in the file. Where Engagemii holds a number, the cell reads 
 | File | What it is |
 |---|---|
 | `engagemii-index-sample-500.csv` | The 500-company sample, one row per company |
-| `columns.md` | The 148 column names, in file order |
+| `columns.md` | The 153 column names, in file order |
 | `LICENSE` | CC BY 4.0 |
 
 ## How to use
