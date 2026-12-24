@@ -17,14 +17,14 @@ This repo holds a 500-company US sample from the Engagemii Index, the global bus
 - Tech stack
 - Business relationships on record
 
-The phone column is in the file. Where Engagemii holds a number, the cell reads "Included at purchase". No phone numbers or email addresses are in this sample.
+The phone and general email columns are in the file. Where Engagemii holds one, the cell reads "Included at purchase". No phone numbers or email addresses are in this sample.
 
 ## Files
 
 | File | What it is |
 |---|---|
 | `engagemii-index-sample-500.csv` | The 500-company sample, one row per company |
-| `columns.md` | The 153 column names, in file order |
+| `columns.md` | The 155 column names, in file order |
 | `LICENSE` | CC BY 4.0 |
 
 ## How to use
