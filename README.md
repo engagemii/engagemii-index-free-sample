@@ -43,7 +43,7 @@ A few things people do with it:
 
 ## The 1 million company list
 
-A larger free list covers 1 million companies with four columns: website, AI visibility level (High/Medium/Low), whether AI engines read about the company in the last 30 days, and whether it has business relationships on record.
+A larger free list covers 1 million companies with four columns: website, AI visibility level (High/Medium/Low), whether AI engines read its Engagemii Index page in the last 30 days, and whether it has business relationships on record.
 
 Get either dataset here:
 
