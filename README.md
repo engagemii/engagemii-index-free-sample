@@ -4,11 +4,11 @@
 
 Free data on how visible companies are to AI assistants (ChatGPT, Claude, Perplexity, Gemini and others).
 
-This repo holds a 500-company US sample from the Engagemii Index, the global business index: 85 million companies, what they do, where they are and how AI sees them. Engagemii logs which AI engines read about each company and how often.
+This repo holds a 500-company US sample from the Engagemii Index, the global business index: 85 million companies, what they do, where they are and how AI sees them. The Engagemii Index logs which AI engines read about each company and how often.
 
 ## What is in the sample
 
-500 US companies, one row each, with every field Engagemii holds:
+500 US companies, one row each, with every field the Engagemii Index holds:
 
 - AI visibility score
 - Which AI engines read about the company and how often
@@ -17,7 +17,7 @@ This repo holds a 500-company US sample from the Engagemii Index, the global bus
 - Tech stack
 - Business relationships on record
 
-The phone and general email columns are in the file. Where Engagemii holds one, the cell reads "Included at purchase". No phone numbers or email addresses are in this sample.
+The phone and general email columns are in the file. Where the Engagemii Index holds one, the cell reads "Included at purchase". No phone numbers or email addresses are in this sample.
 
 ## Files
 
