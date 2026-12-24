@@ -1,4 +1,4 @@
-# Columns (153), in file order
+# Columns (155), in file order
 
 1. `companyName`
 2. `domain`
@@ -144,12 +144,14 @@
 142. `longitude`
 143. `siteStatus`
 144. `siteLastChecked`
-145. `phone`
-146. `openingHours`
-147. `businessType`
-148. `priceRange`
-149. `foundingYear`
-150. `logoUrl`
-151. `chainBrand`
-152. `locationCount`
-153. `_license`
+145. `detailsLastChecked`
+146. `phone`
+147. `companyEmail`
+148. `openingHours`
+149. `businessType`
+150. `priceRange`
+151. `foundingYear`
+152. `logoUrl`
+153. `chainBrand`
+154. `locationCount`
+155. `_license`
